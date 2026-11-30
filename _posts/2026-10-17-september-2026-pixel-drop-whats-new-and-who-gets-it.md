@@ -51,6 +51,8 @@ Open Settings, then System, then Software updates, and check for an update. Menu
 
 If you have a Pixel 6 or newer, the VIPs widget is the one change you will notice. If you are in the US, Gboard Scam Detection adds protection. Check your region before expecting the rest.
 
+For the next update, see [our November 2026 Pixel Drop post](https://frontbuffer.net/tech/november-2026-pixel-drop-whats-new-and-who-gets-it/).
+
 Checked October 16, 2026 against Google's post and the reports listed below.
 
 ---
