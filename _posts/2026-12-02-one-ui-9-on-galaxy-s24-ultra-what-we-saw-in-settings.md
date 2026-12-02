@@ -5,6 +5,9 @@ date: 2026-12-02 14:00:00 +0000
 categories: [tech]
 tags: ["explainer", "samsung", "one ui 9", "galaxy ai"]
 excerpt: 'We checked One UI 9.0 on a Galaxy S24 Ultra: which Galaxy AI features appear in Settings, what Samsung says each one needs, and what we could not confirm.'
+header:
+  image: https://images.frontbuffer.net/posts/one-ui-9-on-galaxy-s24-ultra-what-we-saw-in-settings/og.png
+  overlay_filter: 0
 author_profile: false
 read_time: true
 share: true
