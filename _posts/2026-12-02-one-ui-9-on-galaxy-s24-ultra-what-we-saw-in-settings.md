@@ -1,4 +1,14 @@
-# One UI 9 on Galaxy S24 Ultra: What We Saw in Settings
+---
+layout: single
+title: 'One UI 9 on Galaxy S24 Ultra: What We Saw in Settings'
+date: 2026-12-02 14:00:00 +0000
+categories: [tech]
+tags: ["explainer", "samsung", "one ui 9", "galaxy ai"]
+excerpt: 'We checked One UI 9.0 on a Galaxy S24 Ultra: which Galaxy AI features appear in Settings, what Samsung says each one needs, and what we could not confirm.'
+author_profile: false
+read_time: true
+share: true
+---
 
 We looked at One UI 9 on a Galaxy S24 Ultra and compared its Settings screens with what Samsung says One UI 9 adds. Five of the features Samsung names appear in the Galaxy AI menu, we could not find Privacy Alerts by name, and we did not run any of the features.
 
@@ -56,5 +66,3 @@ On this phone, Settings, Security and privacy has a Privacy section with "Permis
 Sources:
 - [Samsung Begins Official Rollout of One UI 9, Bringing the Latest Galaxy Experiences to More Devices, Samsung Newsroom](https://news.samsung.com/global/samsung-begins-official-rollout-of-one-ui-9-bringing-the-latest-galaxy-experiences-to-more-devices)
 
-<!-- excerpt: We checked One UI 9.0 on a Galaxy S24 Ultra: which Galaxy AI features appear in Settings, what Samsung says each one needs, and what we could not confirm. -->
-<!-- tags: explainer, samsung, one ui 9, galaxy ai -->
