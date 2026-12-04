@@ -2,7 +2,7 @@
 layout: single
 title: "Samsung Health vs Google Health Connect Feature Comparison"
 date: 2026-07-17 10:00:00 +0900
-last_modified_at: 2026-11-30 00:00:00 +0000
+last_modified_at: 2026-12-04 00:00:00 +0000
 categories: [tech]
 tags: ["samsung health", "google health connect", "health connect comparison", "fitness data sync"]
 excerpt: "Samsung Health is the app you look at. Health Connect is the on-device store apps share through. What each does, how they sync, and what the sync leaves out."
@@ -54,12 +54,12 @@ In practice this means a workout app that writes to Health Connect can have its 
 
 ## What we saw on our Galaxy S24 Ultra
 
-We looked at the menus on one Galaxy S24 Ultra running One UI 9.0 and Android 17. The labels are Korean on our phone, and the English names here are our translation. We read the menus and did not test a sync.
+We looked at the menus on one Galaxy S24 Ultra running One UI 9.0 and Android 17. The English names here are our own translations of the labels we read. We read the menus and did not test a sync.
 
-- **Inside Samsung Health:** Settings has a section called Connected apps and services (연결된 앱 및 서비스). Its first entry is Health Connect (헬스 커넥트), with the status "Access allowed" (접근 허용됨) under it. This matches the path in the Samsung page above.
-- **Samsung Cloud sync:** a separate switch near the top of the same Settings screen, labelled in Korean as 삼성 클라우드 동기화. It was off on our phone. Its note says only health data you have consented to process can be synced.
-- **Health Connect itself:** on this phone it was not under Settings, Security and privacy, Privacy. We found it under Settings, Security and privacy, Other privacy settings (기타 개인정보 설정), in a Google section. Android's documentation gives the Android 14 path, so the difference may come from the Android or One UI version.
-- **Inside Health Connect:** the screen lists health apps, then Data and access (데이터 및 액세스), Recent access (최근 액세스), Devices (기기) and Data management (데이터 관리), which covers auto-delete, data sources, and backup and restore. Samsung Health appeared in the list of health apps without the "not connected" label that other apps showed.
+- **Inside Samsung Health:** Settings has a section called Connected apps and services. Its first entry is Health Connect, with the status "Access allowed" under it. This matches the path in the Samsung page above.
+- **Samsung Cloud sync:** a separate switch near the top of the same Settings screen. It was off on our phone. Its note says only health data you have consented to process can be synced.
+- **Health Connect itself:** on this phone it was not under Settings, Security and privacy, Privacy. We found it under Settings, Security and privacy, Other privacy settings, in a Google section. Android's documentation gives the Android 14 path, so the difference may come from the Android or One UI version.
+- **Inside Health Connect:** the screen lists health apps, then Data and access, Recent access, Devices and Data management, which covers auto-delete, data sources, and backup and restore. Samsung Health appeared in the list of health apps without the "not connected" label that other apps showed.
 
 We did not open the Health Connect settings page inside Samsung Health, so we cannot say which data types are shared on our phone.
 
@@ -104,6 +104,7 @@ Checked October 15, 2026 against Samsung and Android documentation. The Galaxy S
 - October 15, 2026: checked against Samsung and Android documentation.
 - November 3, 2026: added the readers' questions above. No facts were changed.
 - November 30, 2026: added a section on the menus we saw on a Galaxy S24 Ultra, and the path to Health Connect on that phone.
+- December 4, 2026: reworded how menu labels are named. The findings above were not changed.
 
 ---
 

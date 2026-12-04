@@ -3,7 +3,7 @@ layout: single
 permalink: /tech/how-to-backup-samsung-health-data-before-account-deletion/
 title: 'How to Back Up Samsung Health Data Before Switching or Deleting'
 date: 2026-07-16 10:00:00 +0900
-last_modified_at: 2026-11-30 00:00:00 +0900
+last_modified_at: 2026-12-04 00:00:00 +0900
 categories: [tech]
 tags: ["samsung health", "export samsung health data", "samsung health backup", "samsung account deletion"]
 excerpt: "Deleting your Samsung account erases Samsung Health data for good. Here is how to back it up, restore it on a new phone, and carry it to Health Connect."
@@ -67,11 +67,11 @@ Samsung's pages do not describe the file format. Third-party guides describe a f
 
 ### What we saw on our Galaxy S24 Ultra
 
-We opened the menus on one Galaxy S24 Ultra running One UI 9.0 and Android 17. The labels are Korean on our phone, and the English names here are our translation.
+We opened the menus on one Galaxy S24 Ultra running One UI 9.0 and Android 17. The English names here are our own translations of the labels we read.
 
-- **Where the option is:** in Samsung Health's Settings, the privacy group at the lower end of the list has **Download personal data** (개인 데이터 다운로드), **Delete personal data** (개인 데이터 삭제) and **Leave Samsung Health** (삼성 헬스 탈퇴). This matches the route above.
+- **Where the option is:** in Samsung Health's Settings, the privacy group at the lower end of the list has **Download personal data**, **Delete personal data** and **Leave Samsung Health**. This matches the route above.
 - **The first screen:** it says to press the button below to download, and that personal data stored on the phone and on Samsung's servers will be downloaded. It has one **Download** button and nothing else.
-- **Samsung Cloud:** the top of Settings shows a Samsung account entry and a **Samsung Cloud sync** switch (삼성 클라우드 동기화). The switch was off on our phone, and its note says only health data you have consented to process can be synced. We did not open the account entry, so we did not check the Samsung Cloud back up and restore steps above.
+- **Samsung Cloud:** the top of Settings shows a Samsung account entry and a **Samsung Cloud sync** switch. The switch was off on our phone, and its note says only health data you have consented to process can be synced. We did not open the account entry, so we did not check the Samsung Cloud back up and restore steps above.
 
 We did not press Download. We did not check the permission prompts, the sign-in step, the file location or what the files contain, so those parts still rest on Samsung's support pages.
 
@@ -108,6 +108,7 @@ If you are leaving Samsung and will stop signing in, note Samsung's inactivity p
 ## Update log
 
 - November 30, 2026: added what we saw on a Galaxy S24 Ultra for the download and Health Connect menus.
+- December 4, 2026: reworded how menu labels are named. The findings above were not changed.
 
 ---
 Sources:
