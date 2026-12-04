@@ -2,9 +2,13 @@
 layout: single
 title: 'One UI 9 on Galaxy S24 Ultra: What We Saw in Settings'
 date: 2026-12-02 14:00:00 +0000
+last_modified_at: 2026-12-04 00:00:00 +0000
 categories: [tech]
 tags: ["explainer", "samsung", "one ui 9", "galaxy ai"]
 excerpt: 'We checked One UI 9.0 on a Galaxy S24 Ultra: which Galaxy AI features appear in Settings, what Samsung says each one needs, and what we could not confirm.'
+header:
+  image: https://images.frontbuffer.net/posts/one-ui-9-on-galaxy-s24-ultra-what-we-saw-in-settings/og.png
+  overlay_filter: 0
 author_profile: false
 read_time: true
 share: true
@@ -12,7 +16,7 @@ share: true
 
 We looked at One UI 9 on a Galaxy S24 Ultra and compared its Settings screens with what Samsung says One UI 9 adds. Five of the features Samsung names appear in the Galaxy AI menu, we could not find Privacy Alerts by name, and we did not run any of the features.
 
-*Checked November 30, 2026 against Samsung Newsroom's One UI 9 rollout post of September 16, 2026, and the Settings screens of one Galaxy S24 Ultra (Korean model SM-S928N). We read menus on that phone. We did not run the features themselves.*
+*Checked November 30, 2026 against Samsung Newsroom's One UI 9 rollout post of September 16, 2026, and the Settings screens of one Galaxy S24 Ultra (model SM-S928N). We read menus on that phone. We did not run the features themselves.*
 
 ## What we checked on the phone
 
@@ -29,7 +33,7 @@ Samsung's September 16 post says the rollout began that day with the Galaxy S26 
 | My FanCam | Keeps a chosen person centered in a recorded video. Needs a Samsung Account login | Listed in the Galaxy AI menu |
 | Now Brief | Generative and editable cards for health, weather and video. Needs a Samsung Account login | Listed in the Galaxy AI menu |
 | Now Nudge | Context-aware suggestions, such as reservation details in a text chat. Needs a Samsung Account login and works with Samsung Messages, Google Messages and Google Chat | Listed in the Galaxy AI menu |
-| Interpreter | Thread View, faster Conversation Mode, quicker playback with compatible Galaxy Buds. Needs a Samsung Account login, and some languages need a language pack | Listed in the Galaxy AI menu as 통역 |
+| Interpreter | Thread View, faster Conversation Mode, quicker playback with compatible Galaxy Buds. Needs a Samsung Account login, and some languages need a language pack | Listed in the Galaxy AI menu |
 | Creative Studio | Image ideas tied to upcoming events | Listed in the Galaxy AI menu |
 | Privacy Alerts | On-device AI flags risks such as unneeded background permission attempts | Not found under that name (see below) |
 | Security Brief | Malware, unknown-source app and permission alerts inside Now Brief | Not checked |
@@ -41,14 +45,14 @@ Samsung's footnotes say accuracy is not guaranteed for My FanCam, Now Brief, Now
 
 ## Where to find Galaxy AI on this phone
 
-Open Settings and look for Galaxy AI, or type "Galaxy AI" into the Settings search box. Our phone's menu has Korean labels, and the screen title is Galaxy AI with the subtitle 향상된 인텔리전스 (Advanced intelligence). The English names below are our own translation, except Now brief and Now nudge, which the menu shows in English.
+Open Settings and look for Galaxy AI, or type "Galaxy AI" into the Settings search box. The screen title is Galaxy AI with the subtitle Advanced intelligence. The English names below are our own translations of the labels we read, except Now brief and Now nudge, which the menu shows in English.
 
 - Call Assist, Writing Assist, Interpreter
 - Note Assist, Transcript Assist, Browsing Assist
 - Photo Assist, Creative Studio, My FanCam, Audio Eraser, Weather wallpaper
 - Now brief, Now nudge, Health Assist
 
-At the bottom there is a switch labelled "Process data only on device" (기기 내에서만 데이터 처리). Its note says some Advanced intelligence features need online processing for better results. The switch was off on our phone, and we do not know whether that is the factory default or our earlier setting.
+At the bottom there is a switch labelled "Process data only on device". Its note says some Advanced intelligence features need online processing for better results. The switch was off on our phone, and we do not know whether that is the factory default or our earlier setting.
 
 ## What we found under Security and privacy
 
@@ -61,6 +65,10 @@ On this phone, Settings, Security and privacy has a Privacy section with "Permis
 - Whether Privacy Alerts, Security Brief, Warranty and Care, Document Scan, Voice Recorder or Scam Detection are present and working on our phone.
 - Whether any listed feature works in your language or country, or what it needs beyond what Samsung's footnotes state.
 - How any feature performs, because we did not run them.
+
+## Update log
+
+- December 4, 2026: reworded how menu labels are named. The findings above were not changed.
 
 ---
 Sources:

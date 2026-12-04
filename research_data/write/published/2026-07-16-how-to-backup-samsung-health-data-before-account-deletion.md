@@ -3,7 +3,7 @@ layout: single
 permalink: /tech/how-to-backup-samsung-health-data-before-account-deletion/
 title: 'How to Back Up Samsung Health Data Before Switching or Deleting'
 date: 2026-07-16 10:00:00 +0900
-last_modified_at: 2026-10-20 00:00:00 +0900
+last_modified_at: 2026-12-04 00:00:00 +0900
 categories: [tech]
 tags: ["samsung health", "export samsung health data", "samsung health backup", "samsung account deletion"]
 excerpt: "Deleting your Samsung account erases Samsung Health data for good. Here is how to back it up, restore it on a new phone, and carry it to Health Connect."
@@ -17,7 +17,7 @@ share: true
 
 Deleting your Samsung account removes the data tied to it, and Samsung Health is on that list. Samsung's support page for the UAE says deleting an account [removes your personal data and linked services such as Samsung Cloud, Samsung Pay and Samsung Health](https://www.samsung.com/ae/support/apps-services/how-can-i-delete-my-samsung-account/), and [Android Police reports](https://www.androidpolice.com/delete-samsung-account-tutorial/) that the deleted information includes cloud storage, Samsung Health data and purchase history. The right backup depends on what you are doing: moving to a new Galaxy phone, keeping a personal archive, or leaving Samsung. This guide covers all three.
 
-*Menu names vary by region, phone and app version. Checked October 15, 2026.*
+*Menu names vary by region, phone and app version. Checked October 15, 2026. The Galaxy S24 Ultra section was checked on November 30, 2026, on one phone.*
 
 ---
 
@@ -65,13 +65,23 @@ Samsung's [US support page](https://www.samsung.com/us/support/answer/ANS1000137
 
 Samsung's pages do not describe the file format. Third-party guides describe a folder of CSV files, one per data type, with names beginning with `com.samsung.health` or `com.samsung.shealth`, plus a folder of JSON files with finer readings, as in [this walkthrough on Medium](https://medium.com/@dimshik100/how-to-extract-your-personal-samsung-health-data-514bbe2331f7). A [2026 open-source project](https://github.com/davidmosiah/samsung-health-mcp) that reads these exports says the layout can vary by app version, locale and device. Some values are numeric codes. One [converter project](https://github.com/lionheart/health-csv-importer-samsung) maps sleep stages 40001 to 40004 to awake, light, deep and REM. Expect to need a reference to read the files.
 
+### What we saw on our Galaxy S24 Ultra
+
+We opened the menus on one Galaxy S24 Ultra running One UI 9.0 and Android 17. The English names here are our own translations of the labels we read.
+
+- **Where the option is:** in Samsung Health's Settings, the privacy group at the lower end of the list has **Download personal data**, **Delete personal data** and **Leave Samsung Health**. This matches the route above.
+- **The first screen:** it says to press the button below to download, and that personal data stored on the phone and on Samsung's servers will be downloaded. It has one **Download** button and nothing else.
+- **Samsung Cloud:** the top of Settings shows a Samsung account entry and a **Samsung Cloud sync** switch. The switch was off on our phone, and its note says only health data you have consented to process can be synced. We did not open the account entry, so we did not check the Samsung Cloud back up and restore steps above.
+
+We did not press Download. We did not check the permission prompts, the sign-in step, the file location or what the files contain, so those parts still rest on Samsung's support pages.
+
 ---
 
 ## Moving to a non-Samsung phone: Health Connect
 
 Health Connect is Android's on-device store for health data. Android's documentation says it is [part of the Android system starting with Android 14, and a Play Store app on Android 13 and lower](https://developer.android.com/health-and-fitness/guides/health-connect/plan/availability).
 
-Samsung's developer documentation says Samsung Health [synchronizes with Health Connect in both directions](https://developer.samsung.com/health/blog/en/accessing-samsung-health-data-through-health-connect). In Samsung Health, go to **Settings**, then **Health Connect**, and grant the permissions it asks for. The same page lists **Sync with Samsung Cloud** turned on as part of the settings. It was written in 2025, so check the labels on your phone.
+Samsung's developer documentation says Samsung Health [synchronizes with Health Connect in both directions](https://developer.samsung.com/health/blog/en/accessing-samsung-health-data-through-health-connect). In Samsung Health, go to **Settings**, then **Health Connect**, and grant the permissions it asks for. On our Galaxy S24 Ultra, Health Connect sits under **Connected apps and services** in that Settings list. The same page lists **Sync with Samsung Cloud** turned on as part of the settings. It was written in 2025, so check the labels on your phone.
 
 Limits to know:
 
@@ -92,6 +102,13 @@ Keep the downloaded archive too, since it is the copy of your full history.
 5. **Treat the downloaded files as an archive.** Samsung's pages checked do not describe restoring from them.
 
 If you are leaving Samsung and will stop signing in, note Samsung's inactivity policy. [Android Police reported](https://www.androidpolice.com/samsung-account-deletion-july-31/) that Samsung would delete accounts inactive for 24 months, with associated data, and would warn users first.
+
+---
+
+## Update log
+
+- November 30, 2026: added what we saw on a Galaxy S24 Ultra for the download and Health Connect menus.
+- December 4, 2026: reworded how menu labels are named. The findings above were not changed.
 
 ---
 Sources:

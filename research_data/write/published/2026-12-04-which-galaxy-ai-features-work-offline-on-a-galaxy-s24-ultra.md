@@ -5,6 +5,9 @@ date: 2026-12-04 14:39:00 +0000
 categories: [tech]
 tags: ["explainer", "samsung", "galaxy ai", "offline"]
 excerpt: 'We tried Interpreter, Transcript Assist and Writing Assist in airplane mode on a Galaxy S24 Ultra and compared them with Samsung''s offline list.'
+header:
+  image: https://images.frontbuffer.net/posts/which-galaxy-ai-features-work-offline-on-a-galaxy-s24-ultra/og.png
+  overlay_filter: 0
 author_profile: false
 read_time: true
 share: true

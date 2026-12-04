@@ -2,7 +2,7 @@
 layout: single
 title: 'Samsung Health Not Syncing: Last Synced Date and Fixes'
 date: 2026-10-19 14:18:00 +0000
-last_modified_at: 2026-10-21 00:00:00 +0000
+last_modified_at: 2026-12-04 00:00:00 +0000
 categories: [tech]
 tags: ["guide", "samsung", "health", "syncing", "fixes"]
 excerpt: 'Samsung Health not syncing? Fix old "Last synced" dates, missing data, or app issues. Troubleshoot Samsung account, Health Connect, and watch sync'
@@ -16,7 +16,7 @@ share: true
 
 If Samsung Health shows an old "Last synced" date, or your data is missing on a new phone or in another app, first work out which sync is failing. Samsung Health has two separate ones: a sync with your Samsung account that backs data up and restores it on other devices, and a sync with Health Connect that shares data with other apps on the same phone. A watch also feeds the phone separately. The fixes differ for each, and most of the steps below come from Samsung support pages and from replies by Samsung staff on Samsung's community forums.
 
-*Checked October 16, 2026. Samsung's menu labels have changed over time and differ by region.*
+*Checked October 16, 2026. Samsung's menu labels have changed over time and differ by region. On December 4, 2026 we also read menus on one Galaxy S24 Ultra; see the section on that phone below. We did not re-open the sources listed at the end on that date.*
 
 ## Which sync is broken
 
@@ -44,6 +44,28 @@ Work through these in order.
 - **A newly connected app sees only about 30 days of history by default,** according to [Android's documentation](https://developer.android.com/health-and-fitness/guides/health-connect/develop/read-data). That is how Health Connect works, not a sync failure.
 - **Google Fit is a separate system.** If you also use Google Fit, our explainer [Google Fit vs Health Connect: Are They the Same?](https://frontbuffer.net/tech/google-fit-vs-health-connect-are-they-the-same/) covers what is ending and what is not.
 
+## What we saw on a Galaxy S24 Ultra
+
+On December 4, 2026 we read the menus below on one Galaxy S24 Ultra (model SM-S928N) running One UI 9.0. The phone showed Samsung Health version 7.1.4.003. The English names in the table are our own translations of the labels we read. Samsung's English names may differ. This section lists labels we read on the screen. It does not report the result of a sync, a cache clear or a reset.
+
+| Where we looked | What the phone showed | How it compares with the steps above |
+|---|---|---|
+| Samsung Health Settings, Samsung Cloud sync | The screen has two entries: Sync now and Sync options. Sync options offers two choices: Wi-Fi only and Wi-Fi or mobile data. The screen text says syncing happens only on Wi-Fi when the Wi-Fi option is selected | The Canada page describes a **Sync only on Wi-Fi** switch. Our phone words the same idea as a choice between two options, so match the setting by meaning, not by name. The entry name is closest to the "Sync with Samsung Cloud" label mentioned above |
+| Settings, Apps, Samsung Health | An app info screen that shows the app version, and buttons at the bottom that include Open, Delete and Force stop | Samsung Members staff name Force stop in the cache steps. On our phone it is a button at the bottom of the app info screen |
+| Storage screen inside that app info | Four rows: Application, Data, Cache and Total. Two buttons: Clear data and Clear cache | This matches the cache steps above. Clear data is on the same screen as Clear cache, so read the label before you tap |
+| Samsung Health Settings, Connected apps and services, Health Connect | The data and access screen lists Distance, Steps, Activity and Calories burned | Samsung Developers describe Settings, Health Connect, Data and access. On our phone Health Connect sits one level down, under Connected apps and services |
+| Error reports | We did not find a menu named Error reports. We did find a Contact us button with a Send question or error option | Step 6 above names Settings, Error reports, from Samsung staff replies. On our phone the closest label we found was the contact option, which is our reading and not a Samsung statement |
+
+Our reading, not a Samsung statement: the labels differ from the support pages in small ways, but each step above has a matching screen on our phone, except Error reports, which we could not find by that name. Samsung's pages are dated, and the Canada page was updated in November 2024, so menus may have moved between app versions. Other models, regions and app versions may differ.
+
+What we could not confirm on the phone:
+
+- What Sync now does or how long it takes. We are not reporting a sync result.
+- Where the Last synced date appears on the screens we read.
+- What changing Sync options does to existing data.
+- Where the Contact us button sits inside the app, and what the error option sends.
+- Samsung's own English names for the labels we read.
+
 ## Do not reset the app to fix sync
 
 One user on Samsung's US community reset Samsung Health after sync stopped, which cleared their statistics. The app then showed "No synced data," and the data came back only after it resynced, according to the [thread](https://us.community.samsung.com/t5/Galaxy-S21/Samsung-Health-not-syncing-for-days/td-p/3367951). The accepted answer in that thread says a resync after a reset may take time, and that you should be signed in with the correct Samsung account and have a stable connection.
@@ -53,6 +75,10 @@ Because a reset can erase local data, download a copy first. Our guide on [backi
 ## If nothing works
 
 Contact Samsung Support with the error message and the log file from Settings, Error reports. Samsung's pages checked for this article do not list a fix beyond these steps.
+
+## Update log
+
+- December 4, 2026: added the section on a Galaxy S24 Ultra. The steps and sources above were not changed.
 
 ---
 Sources:
