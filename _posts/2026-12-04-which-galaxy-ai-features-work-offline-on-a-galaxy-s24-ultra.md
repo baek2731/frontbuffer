@@ -1,4 +1,14 @@
-# Which Galaxy AI Features Work Offline on a Galaxy S24 Ultra
+---
+layout: single
+title: 'Which Galaxy AI Features Work Offline on a Galaxy S24 Ultra'
+date: 2026-12-04 14:39:00 +0000
+categories: [tech]
+tags: ["explainer", "samsung", "galaxy ai", "offline"]
+excerpt: 'We tried Interpreter, Transcript Assist and Writing Assist in airplane mode on a Galaxy S24 Ultra and compared them with Samsung''s offline list.'
+author_profile: false
+read_time: true
+share: true
+---
 
 We tried three Galaxy AI features in airplane mode on a Galaxy S24 Ultra running One UI 9.0 and compared the results with what Samsung's older support pages say. Interpreter and Transcript Assist worked offline. Writing Assist did not show its options, and Samsung's "Process data only on device" switch changed nothing we could see.
 
@@ -42,5 +52,3 @@ Sources:
 - [The Knox Journals: Stay in Control of Your Security, Samsung Newsroom Singapore](https://news.samsung.com/sg/the-knox-journals-stay-in-control-of-your-security-your-data-used-exactly-how-you-see-fit)
 - [Samsung Begins Official Rollout of One UI 9, Samsung Newsroom](https://news.samsung.com/global/samsung-begins-official-rollout-of-one-ui-9-bringing-the-latest-galaxy-experiences-to-more-devices)
 
-<!-- excerpt: We tried Interpreter, Transcript Assist and Writing Assist in airplane mode on a Galaxy S24 Ultra and compared them with Samsung's offline list. -->
-<!-- tags: explainer, samsung, galaxy ai, offline -->
