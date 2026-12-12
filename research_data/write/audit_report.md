@@ -1,21 +1,10 @@
 # Frontbuffer 주간 품질 감사 리포트
-생성: 2026-12-04 22:16 UTC  |  dry-run: False
+생성: 2026-12-12 07:21 UTC  |  dry-run: False
 
 ## 요약
-- 자동 수정: **9건**
+- 자동 수정: **0건**
 - 수동 확인 필요: **29건**
 - final/ 스택 잔량: **0편**
-
-## ✅ 자동 수정 — published/ 동기화
-- published/2026-12-02-one-ui-9-on-galaxy-s24-ultra-what-we-saw-in-settings.md 내용 불일치 → _posts/ 기준으로 덮어씀
-- published/2026-09-14-05-gta-6s.md 내용 불일치 → _posts/ 기준으로 덮어씀
-- published/2026-10-03-pixel-10-vs-pixel-11-camera-low-light-and-voice-typing-compa.md 내용 불일치 → _posts/ 기준으로 덮어씀
-- published/2026-10-17-september-2026-pixel-drop-whats-new-and-who-gets-it.md 내용 불일치 → _posts/ 기준으로 덮어씀
-- published/2026-07-16-how-to-backup-samsung-health-data-before-account-deletion.md 내용 불일치 → _posts/ 기준으로 덮어씀
-- published/2026-12-04-which-galaxy-ai-features-work-offline-on-a-galaxy-s24-ultra.md 내용 불일치 → _posts/ 기준으로 덮어씀
-- published/2026-07-17-samsung-health-vs-google-health-connect-feature-comparison.md 내용 불일치 → _posts/ 기준으로 덮어씀
-- published/2026-10-19-samsung-health-not-syncing-last-synced-date-and-fixes.md 내용 불일치 → _posts/ 기준으로 덮어씀
-- published/2026-10-05-what-is-pixel-voice-typing-and-how-to-use-its-best-features.md 내용 불일치 → _posts/ 기준으로 덮어씀
 
 ## ⚠️ 수동 확인 필요 — 단어 수 미달
 - 2026-08-08-06-android-auto_comparison.md — 593단어
