@@ -1534,6 +1534,19 @@
       "hub_cluster": "",
       "verified_keywords": [],
       "slug": "2026-12-04-which-galaxy-ai-features-work-offline-on-a-galaxy-s24-ultra"
+    },
+    {
+      "status": "live",
+      "date": "2026-12-16",
+      "title": "Windows 11 KB5135566 Fails With 0x800f081f: What We Know",
+      "live_url": "https://frontbuffer.net/tech/windows-11-kb5135566-fails-with-0x800f081f-what-we-know/",
+      "categories": [
+        "tech"
+      ],
+      "content_type": "EXPLAINER",
+      "hub_cluster": "",
+      "verified_keywords": [],
+      "slug": "2026-12-16-windows-11-kb5135566-fails-with-0x800f081f-what-we-know"
     }
   ],
   "_last_updated": "2026-08-07T14:54:21.320932+00:00"
