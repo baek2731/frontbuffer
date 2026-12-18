@@ -5,6 +5,9 @@ date: 2026-12-16 14:20:00 +0000
 categories: [tech]
 tags: ["explainer", "windows 11", "windows update", "troubleshooting"]
 excerpt: 'Windows 11 KB5135566 can fail to install with error 0x800f081f. What Microsoft lists as known issues, what the Bluetooth fix covers, and what is unconfirmed.'
+header:
+  image: https://images.frontbuffer.net/posts/windows-11-kb5135566-fails-with-0x800f081f-what-we-know/og.png
+  overlay_filter: 0
 author_profile: false
 read_time: true
 share: true

@@ -1,10 +1,13 @@
 # Frontbuffer 주간 품질 감사 리포트
-생성: 2026-12-12 07:21 UTC  |  dry-run: False
+생성: 2026-12-18 19:24 UTC  |  dry-run: False
 
 ## 요약
-- 자동 수정: **0건**
+- 자동 수정: **1건**
 - 수동 확인 필요: **29건**
 - final/ 스택 잔량: **0편**
+
+## ✅ 자동 수정 — published/ 동기화
+- published/2026-12-16-windows-11-kb5135566-fails-with-0x800f081f-what-we-know.md 내용 불일치 → _posts/ 기준으로 덮어씀
 
 ## ⚠️ 수동 확인 필요 — 단어 수 미달
 - 2026-08-08-06-android-auto_comparison.md — 593단어
