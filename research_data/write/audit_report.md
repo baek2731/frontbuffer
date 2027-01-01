@@ -1,5 +1,5 @@
 # Frontbuffer 주간 품질 감사 리포트
-생성: 2026-12-25 20:21 UTC  |  dry-run: False
+생성: 2027-01-01 21:32 UTC  |  dry-run: False
 
 ## 요약
 - 자동 수정: **0건**
